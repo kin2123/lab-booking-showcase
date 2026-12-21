@@ -1,0 +1,13 @@
+**/target/
+**/node_modules/
+**/dist/
+**/uploads/
+**/.env*
+**/.idea/
+**/.vscode/
+*.log
+*.iml
+*.pem
+*.key
+*.p12
+.DS_Store
